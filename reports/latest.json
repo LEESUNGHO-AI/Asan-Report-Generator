@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-14T00:57:55.798Z",
-  "week": "W46 (11-09 ~ 11-13)",
-  "dday": 48,
+  "generated": "2026-11-21T01:46:03.094Z",
+  "week": "W47 (11-16 ~ 11-20)",
+  "dday": 41,
   "ai_engine": "claude-sonnet-4",
   "bms": {
     "execRate": 65.99,
@@ -19,5 +19,5 @@
     "plannedRate": 77.4
   },
   "issues": 4,
-  "filename": "주간진도보고서_2026-11-14_W46.docx"
+  "filename": "주간진도보고서_2026-11-21_W47.docx"
 }
