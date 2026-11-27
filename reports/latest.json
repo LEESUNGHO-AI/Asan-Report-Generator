@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-21T01:46:03.094Z",
-  "week": "W47 (11-16 ~ 11-20)",
-  "dday": 41,
+  "generated": "2026-11-28T02:54:29.510Z",
+  "week": "W48 (11-23 ~ 11-27)",
+  "dday": 34,
   "ai_engine": "claude-sonnet-4",
   "bms": {
     "execRate": 65.99,
@@ -10,14 +10,14 @@
   },
   "wbs": {
     "total": 185,
-    "done": 122,
+    "done": 123,
     "inProg": 46,
     "delayed": 10,
-    "waiting": 7,
-    "actualRate": 73.7,
-    "achieveRate": 65.9,
-    "plannedRate": 77.4
+    "waiting": 6,
+    "actualRate": 78,
+    "achieveRate": 66.5,
+    "plannedRate": 81.9
   },
   "issues": 4,
-  "filename": "주간진도보고서_2026-11-21_W47.docx"
+  "filename": "주간진도보고서_2026-11-28_W48.docx"
 }
