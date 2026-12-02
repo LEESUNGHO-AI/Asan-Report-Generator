@@ -1,21 +1,21 @@
 {
   "type": "monthly",
-  "generated": "2026-11-02T10:58:31.470Z",
-  "period": "2026년 11월",
+  "generated": "2026-12-03T02:56:28.027Z",
+  "period": "2026년 12월",
   "bms": {
-    "execRate": 65.99,
-    "totalExec": 158.38407901
+    "execRate": 66.74,
+    "totalExec": 160.18547903
   },
   "wbs": {
     "total": 185,
-    "done": 122,
+    "done": 123,
     "inProg": 46,
     "delayed": 10,
-    "waiting": 7,
-    "actualRate": 73.7,
-    "achieveRate": 65.9,
-    "plannedRate": 77.4
+    "waiting": 6,
+    "actualRate": 78,
+    "achieveRate": 66.5,
+    "plannedRate": 81.9
   },
   "ai_engine": "claude-sonnet-4",
-  "filename": "월별관리카드_2026-11-02.docx"
+  "filename": "월별관리카드_2026-12-03.docx"
 }
