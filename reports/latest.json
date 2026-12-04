@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-28T02:54:29.510Z",
-  "week": "W48 (11-23 ~ 11-27)",
-  "dday": 34,
+  "generated": "2026-12-05T01:41:19.986Z",
+  "week": "W49 (11-30 ~ 12-04)",
+  "dday": 27,
   "ai_engine": "claude-sonnet-4",
   "bms": {
-    "execRate": 65.99,
-    "totalExec": 158.38407901,
+    "execRate": 66.74,
+    "totalExec": 160.18547903,
     "totalBudget": 240
   },
   "wbs": {
@@ -19,5 +19,5 @@
     "plannedRate": 81.9
   },
   "issues": 4,
-  "filename": "주간진도보고서_2026-11-28_W48.docx"
+  "filename": "주간진도보고서_2026-12-05_W49.docx"
 }
