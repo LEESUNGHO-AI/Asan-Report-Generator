@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26T00:30:38.252Z",
-  "week": "W52 (12-21 ~ 12-25)",
-  "dday": 6,
+  "generated": "2027-01-02T01:26:53.390Z",
+  "week": "W1 (12-28 ~ 01-01)",
+  "dday": -1,
   "ai_engine": "claude-sonnet-4",
   "bms": {
     "execRate": 65.79,
@@ -19,5 +19,5 @@
     "plannedRate": 81.9
   },
   "issues": 4,
-  "filename": "주간진도보고서_2026-12-26_W52.docx"
+  "filename": "주간진도보고서_2027-01-02_W1.docx"
 }
