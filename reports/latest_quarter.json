@@ -1,21 +1,21 @@
 {
   "type": "quarter",
-  "generated": "2026-10-02T11:03:11.733Z",
-  "period": "2026년 4분기",
+  "generated": "2027-01-02T11:59:44.386Z",
+  "period": "2027년 1분기",
   "bms": {
-    "execRate": 45.66,
-    "totalExec": 109.57465335
+    "execRate": 65.79,
+    "totalExec": 157.90637403
   },
   "wbs": {
-    "total": 175,
-    "done": 116,
-    "inProg": 41,
+    "total": 185,
+    "done": 123,
+    "inProg": 46,
     "delayed": 10,
-    "waiting": 8,
-    "actualRate": 79.1,
-    "achieveRate": 66.3,
-    "plannedRate": 83.4
+    "waiting": 6,
+    "actualRate": 78,
+    "achieveRate": 66.5,
+    "plannedRate": 81.9
   },
   "ai_engine": "claude-sonnet-4",
-  "filename": "4분기보고서_2026-10-02.docx"
+  "filename": "1분기보고서_2027-01-02.docx"
 }
